@@ -8,13 +8,13 @@ app = FastAPI()
 DATA_FILE = "students.json"
 
 {
-  "name": "Alice",
+  "name": "David",
   "subject_scores": {
-    "Math": 75,
-    "English": 60,
+    "Math": 89,
+    "English": 97,
     "Science": 80
   },
-  "average": 71.67,
+  "average": 88.67,
   "grade": "B"
 }
 
