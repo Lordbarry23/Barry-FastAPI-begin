@@ -1,0 +1,12 @@
+{
+    "Barry": {
+        "company": "Google",
+        "position": "Software Engineer",
+        "status": "pending"
+    },
+    "david": {
+        "company": "Google",
+        "position": "full stack developer",
+        "status": "successful"
+    }
+}
