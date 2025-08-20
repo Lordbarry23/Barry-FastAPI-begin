@@ -1,0 +1,11 @@
+{
+    "David": {
+        "subject_scores": {
+            "Math": 89,
+            "English": 97,
+            "Science": 80
+        },
+        "average": 88.67,
+        "grade": "B"
+    }
+}
